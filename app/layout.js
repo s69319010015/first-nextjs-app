@@ -1,6 +1,7 @@
 import { Noto_Sans_Thai } from "next/font/google";
 import Footer from "./components/Footer";
 import "./globals.css";
+import Navbar from "./components/Navbar";
 
 const notoSansThai = Noto_Sans_Thai({ subsets: ["thai", "latin"] });
 
@@ -13,6 +14,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="th">
       <body className={`${notoSansThai.className} flex min-h-screen flex-col bg-slate-50 text-slate-800`}>
+        <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>
