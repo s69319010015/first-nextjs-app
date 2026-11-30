@@ -32,7 +32,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* ภาพจำลองหน้าจอเว็บไซต์ สร้างจาก div + Tailwind ล้วน ไม่ต้องใช้ไฟล์รูป */}
+          {/* gif endmin */}
           <div className="mx-auto w-full max-w-md rounded-2xl">
             <a
              href="https://endfield.gryphline.com/"
