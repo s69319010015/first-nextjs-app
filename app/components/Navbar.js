@@ -21,8 +21,8 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 bg-slate-900 text-white shadow">
       <nav aria-label="เมนูหลัก" className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
-        <Link href="/" onClick={closeMenus} className="text-lg font-bold">
-          Somchai<span className="text-blue-400">.dev</span>
+        <Link href="/" onClick={closeMenus} className="text-lg font-bold text-blue-400">Naris
+        <span className="text-white">.dev</span>
         </Link>
 
         {/* เมนูจอใหญ่: ซ่อนบนมือถือ (hidden) และแสดงตั้งแต่ md ขึ้นไป (md:flex) */}

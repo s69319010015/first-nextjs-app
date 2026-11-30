@@ -33,20 +33,19 @@ export default function Home() {
           </div>
 
           {/* ภาพจำลองหน้าจอเว็บไซต์ สร้างจาก div + Tailwind ล้วน ไม่ต้องใช้ไฟล์รูป */}
-          <div aria-hidden="true" className="mx-auto w-full max-w-md rounded-2xl bg-white p-5 shadow-xl">
-            <div className="mb-4 flex gap-2">
-              <span className="h-3 w-3 rounded-full bg-red-400" />
-              <span className="h-3 w-3 rounded-full bg-yellow-400" />
-              <span className="h-3 w-3 rounded-full bg-green-400" />
-            </div>
-            <div className="mb-3 h-6 w-2/3 rounded bg-blue-200" />
-            <div className="mb-2 h-3 rounded bg-slate-200" />
-            <div className="mb-6 h-3 w-5/6 rounded bg-slate-200" />
-            <div className="grid grid-cols-3 gap-3">
-              <div className="h-16 rounded-lg bg-blue-100" />
-              <div className="h-16 rounded-lg bg-green-100" />
-              <div className="h-16 rounded-lg bg-yellow-100" />
-            </div>
+          <div className="mx-auto w-full max-w-md rounded-2xl">
+            <a
+            href="https://endfield.gryphline.com/"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="block"
+             >
+              <img
+                src="images/arknights-enmin.gif"
+                alt="enmin"
+               className="mx-auto w-full max-w-md rounded-2xl object-cover"
+              />
+            </a>
           </div>
         </div>
       </section>
