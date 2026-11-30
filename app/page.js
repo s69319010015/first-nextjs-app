@@ -14,14 +14,14 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:py-24">
           <div className="text-center md:text-left">
             <p className="mb-3 font-semibold text-brand">สวัสดีครับ 👋 ผมชื่อ</p>
-            <h1 className="mb-4 text-4xl font-bold leading-tight text-slate-900 md:text-5xl">
-              สมชาย ใจดี
-              <br />
-              <span className="text-brand">Front-End Developer</span>
-            </h1>
-            <p className="mb-8 text-lg text-slate-600">
-              นักศึกษา ปวส. สาขาเทคโนโลยีสารสนเทศ ที่หลงใหลการสร้างเว็บไซต์ที่สวยงามและใช้งานง่าย
-            </p>
+	          <img
+	          src="images/NarisThongjaroen.png"
+	          alt="สมชาย ใจดี - Front-End Developer"
+	          className="mb-4 h-auto max-w-full md:max-w-md"
+	          />
+	          <p className="mb-8 text-lg text-slate-600">
+	          นักศึกษา ปวส. สาขาเทคโนโลยีสารสนเทศ ที่หลงใหลการสร้างเว็บไซต์ที่สวยงามและใช้งานง่าย
+	          </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:justify-center md:justify-start">
               <Link href="/services" className="rounded-lg bg-brand px-6 py-3 font-semibold text-white hover:bg-brand-dark">
                 ดูบริการของฉัน
