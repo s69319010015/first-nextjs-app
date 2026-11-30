@@ -20,7 +20,7 @@ export default function Contact() {
           </Link>
           <Link
             href="/contact"
-            className="text-blue-600 font-semibold border-b-2 border-blue-600 pb-4 -mb-[17px]"
+            className="text-blue-600 font-semibold border-b-2 border-blue-600 pb-4 -mb-[-17px]"
           >
             ติดต่อฉัน
           </Link>
