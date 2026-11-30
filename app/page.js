@@ -35,7 +35,7 @@ export default function Home() {
           {/* ภาพจำลองหน้าจอเว็บไซต์ สร้างจาก div + Tailwind ล้วน ไม่ต้องใช้ไฟล์รูป */}
           <div className="mx-auto w-full max-w-md rounded-2xl">
             <a
-            href="https://endfield.gryphline.com/"
+             href="https://endfield.gryphline.com/"
              target="_blank"
              rel="noopener noreferrer"
              className="block"
